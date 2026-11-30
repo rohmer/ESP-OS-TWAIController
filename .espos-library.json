@@ -517,7 +517,7 @@
       "dependency_ids": [],
       "test_dependency_ids": [],
       "url": "https://github.com/rohmer/ESP-OS-TWAIController.git",
-      "commit": ""
+      "commit": "fc84388524723854e09b527df4583df7c0af3ef5"
     },
     {
       "id": "driver_twai",
@@ -529,7 +529,7 @@
       ],
       "test_dependency_ids": [],
       "url": "https://github.com/rohmer/ESP-OS-TWAI.git",
-      "commit": ""
+      "commit": "825dc3be51ae7c50c0bd68e0bdd56455e30d9b87"
     },
     {
       "id": "driver_uart",
@@ -541,7 +541,7 @@
       ],
       "test_dependency_ids": [],
       "url": "https://github.com/rohmer/ESP-OS-UART.git",
-      "commit": ""
+      "commit": "1c4137322757fd2db47cdd0f89931657e2543f1a"
     },
     {
       "id": "driver_core",

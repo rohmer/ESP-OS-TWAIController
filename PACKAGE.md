@@ -11,6 +11,11 @@ existing license and notice files before redistributing any source.
 
 No peer ESP-OS library is declared. SDK and bundled third-party requirements remain in CMakeLists.txt.
 
+The host contract suite additionally checks the borrowed `TwaiDriver` facade.
+Its test-only peer closure includes `driver_twai` and its `driver_core`
+dependency at the recorded immutable commits. These peers are restored by the
+test runner and do not become production dependencies of `TwaiController`.
+
 ## ESP-IDF integration
 
 Put this checkout in your project's `components/espos_driver_twai_controller` directory, or clone it

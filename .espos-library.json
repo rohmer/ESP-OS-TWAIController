@@ -529,7 +529,7 @@
       ],
       "test_dependency_ids": [],
       "url": "https://github.com/rohmer/ESP-OS-TWAI.git",
-      "commit": "825dc3be51ae7c50c0bd68e0bdd56455e30d9b87"
+      "commit": "ed0bc111eec9cb33fe59259569b922ff0c55a819"
     },
     {
       "id": "driver_uart",
@@ -551,7 +551,7 @@
       "dependency_ids": [],
       "test_dependency_ids": [],
       "url": "https://github.com/rohmer/ESP-OS-DriverCore.git",
-      "commit": "e79142cd302554d1c85aea81f349fef5145b5ac1"
+      "commit": "09b5141f5fd21d84754264a1465c3cd96cff16c9"
     }
   ],
   "test_suites": [
@@ -562,6 +562,8 @@
     }
   ],
   "native_dependency_ids": [],
-  "test_dependency_ids": [],
+  "test_dependency_ids": [
+    "driver_twai"
+  ],
   "generated_driver_cmake": true
 }
